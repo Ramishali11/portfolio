@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font link from google  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Marcellus&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap"
+        rel="stylesheet">
+    <!-- font icon link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link style sheet  -->
+    <link rel="stylesheet" href="/portfolio.css">
+    <!-- tittle o web  -->
+    <title>Portfolio</title>
+
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="logo">
+            <a href="#">Ramish ali</a>
+        </div>
+        <div class="list">
+            <a href="" target="_blank" rel="noopener no-referrer">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+            <a href="" target="_blank" rel="noopener no-referrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>linkedin</span>
+            </a>
+            <a href="" target="_blank" rel="noopener no-referrer">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </header>
+    <main>
+        <!-- section 1:hero  -->
+        <section class="hero-section">
+            <!-- text area of portfolio  -->
+            <div class="text">
+                <h2>Hi, I'm Ramish 👋</h2>
+                <p>I am Ramish Ali, a DCIT student with a strong passion for technology and development. I work as a Web
+                    Developer, creating responsive and modern websites with a focus on clean UI, optimized performance,
+                    and user-friendly design. I enjoy learning new tools and improving my front-end skills, and my goal
+                    is to build creative digital solutions that make a real difference.</p>
+                <div class="links">
+                    <a href="">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Skill</span>
+                    </a>
+                    <a href="">
+                        <i class="fa-solid fa-pen"></i>
+                        <span>Testimony</span>
+                    </a>
+                    <a href="">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </div>
+            </div>
+            <!-- picture box  -->
+            <div class="headshoot">
+                <img src="/pics/WhatsApp Image 2025-10-17 at 9.49.59 AM.jpeg" alt="Ramish ali heatshoot">
+            </div>
+        </section>
+        <!-- section 2 :skill  -->
+        <section class="skill-section">
+            <h2>Skill</h2>
+            <div class="text">
+                I have strong skills in HTML, CSS, and JavaScript, allowing me to create clean and responsive website
+                interfaces. I also work with modern tools and techniques to build fast, user-friendly, and visually
+                appealing web designs
+            </div>
+            <div class="cells">
+                <div class="cell">
+                    <img src="/pics/html.png" alt="HTML LOGO">
+                    <span>HTML</span>
+                </div>
+                <div class="cell">
+                    <img src="/pics/css.jpg" alt="CSS LOGO">
+                    <span>CSS</span>
+                </div>
+                <div class="cell">
+                    <img src="/pics/java.png" alt="JAVASCRIPT">
+                    <span>Javascript</span>
+                </div>
+                <div class="cell">
+                    <img src="/pics/node.js" alt="nodejs">
+                    <span>Node.js</span>
+                </div>
+                <div class="cell">
+                    <img src="/pics/rect4.jpg" alt="React">
+                    <span>React</span>
+                </div>
+            </div>
+        </section>
+        <!-- section 3:testimony -->
+        <section class="testimony-section">
+            <h2>Testimony</h2>
+            <div class="group">
+                <div class="personal-detail">
+                   <div class="picture"> <img src="/pics/me.jpg" alt="me pic"></div>
+                    <p>Ramish ali</p>
+                    <p>"I am WebDeveloper"</p>
+                </div>
+                <div class="text">
+                    I am Ramish Ali, a DCIT student with a strong passion for technology and development. I work as a
+                    Web Developer, creating responsive and modern websites with a focus on clean UI, optimized
+                    performance, and user-friendly design. I enjoy learning new tools and improving my front-end skills,
+                    and my goal is to build creative digital solutions that make a real difference.
+                </div>
+            </div>
+        </section>
+        <!-- section 4:content  -->
+        <section class="content-section">
+            <h2>Contant</h2>
+            <div class="group">
+                <div class="text">
+                    I am Ramish Ali, a DCIT student with a strong passion for technology and development. I work as a
+                    Web Developer, creating responsive and modern websites with a focus on clean UI, optimized
+                    performance, and user-friendly design. I enjoy learning new tools and improving my front-end skills,
+                    and my goal is to build creative digital solutions that make a real difference.
+                </div>
+                <form action="">
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+                    <label for="message">Message</label>
+                    <textarea id="message" cols="auto" rows="10"></textarea>
+                    <button type="submit">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
